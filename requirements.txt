@@ -1,0 +1,6 @@
+streamlit
+streamlit-lottie
+yfinance
+pandas
+plotly
+requests
